@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La Bottiglia · Vini naturali & panini · Campo San Stin, Venezia</title>
+<meta name="description" content="La Bottiglia – piccolo bàcaro in Campo San Stin, San Polo, Venezia. Vini naturali, panini fatti al momento con salumi e formaggi locali. Accanto ai Frari.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Manrope:wght@400;500;600;700&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BarOrPub","name":"La Bottiglia","servesCuisine":["Italian","Panini","Wine bar"],"telephone":"+39 041 476 2426","priceRange":"€",
+"address":{"@type":"PostalAddress","streetAddress":"Campo San Stin 2537, San Polo","postalCode":"30125","addressLocality":"Venezia","addressCountry":"IT"},
+"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Sunday","Monday","Tuesday","Wednesday","Thursday"],"opens":"11:00","closes":"22:30"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Friday","Saturday"],"opens":"11:00","closes":"23:30"}],
+"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.7","reviewCount":"1758","bestRating":"5"}}
+</script>
+<style>
+:root{--night:#0F1A17;--green:#16302A;--green2:#1F4238;--wine:#7A1F2B;--wine2:#9E2B3A;--gold:#D6A84E;--cream:#F4ECDD;--paper:#FAF5EA;--ink:#1A1512;--muted:#7C7166;
+--serif:"Cormorant Garamond",Georgia,serif;--sans:"Manrope",system-ui,sans-serif;--hand:"Caveat",cursive}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 16.5px/1.75 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body.en .it,body:not(.en) .en{display:none!important}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1200px;margin:0 auto;padding:0 30px}
+.k{font:700 11px var(--sans);letter-spacing:.34em;text-transform:uppercase;color:var(--wine)}
+h2.t{font:500 clamp(48px,6.4vw,96px)/.98 var(--serif);letter-spacing:-.01em;margin-top:16px}
+h2.t i{color:var(--wine)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 28px;border-radius:2px;font:700 12px var(--sans);letter-spacing:.18em;text-transform:uppercase;transition:transform .3s,background .3s,color .3s}
+.btn:hover{transform:translateY(-3px)}
+.btn.g{background:var(--gold);color:var(--night)}.btn.g:hover{background:var(--cream)}
+.btn.o{border:1px solid #F4ECDD66;color:var(--cream)}.btn.o:hover{background:var(--cream);color:var(--night)}
+
+.strip{background:var(--wine);color:#F6DCDC;font:600 12.5px var(--sans)}
+.strip .wrap{display:flex;justify-content:space-between;align-items:center;min-height:36px;gap:14px}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:8px;vertical-align:1px}
+.dot.op{background:#A6F0A0;box-shadow:0 0 0 4px #A6F0A033}.dot.cl{background:var(--gold)}
+nav{position:sticky;top:0;z-index:50;background:#0F1A17e6;backdrop-filter:blur(14px);color:var(--cream);border-bottom:1px solid #F4ECDD14}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.logo{font:600 30px/1 var(--serif);font-style:italic}
+.logo small{display:block;font:700 9px var(--sans);letter-spacing:.34em;text-transform:uppercase;color:var(--gold);margin-top:5px;font-style:normal}
+.links{display:flex;gap:34px;font-size:13.5px;font-weight:600;color:#D9CFBF}
+.links a:hover{color:var(--gold)}
+.nr{display:flex;gap:12px;align-items:center}
+.lang{display:flex;border:1px solid #F4ECDD33;border-radius:99px;padding:3px}
+.lang button{border:0;background:none;font:700 11.5px var(--sans);padding:7px 12px;border-radius:99px;cursor:pointer;color:var(--cream)}
+.lang button.on{background:var(--gold);color:var(--night)}
+nav .btn{padding:11px 18px;font-size:11px}
+
+/* HERO */
+.hero{background:radial-gradient(ellipse at 70% 30%,#24493F,transparent 60%),var(--night);color:var(--cream);position:relative;overflow:hidden}
+.hg{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;min-height:720px;padding-top:60px;padding-bottom:150px;position:relative;z-index:2}
+.eyebrow{font:500 30px var(--hand);color:var(--gold);opacity:0;animation:fi 1s .2s forwards}
+.hero h1{font:500 clamp(76px,11vw,170px)/.86 var(--serif);letter-spacing:-.02em;margin:10px 0 26px}
+.hero h1 span{display:block;overflow:hidden;padding-bottom:.08em}
+.hero h1 b{display:block;font-weight:500;transform:translateY(105%);animation:up 1.3s cubic-bezier(.2,.8,.1,1) .35s forwards}
+.hero h1 span:nth-child(2) b{font-style:italic;color:var(--gold);animation-delay:.5s;padding-left:.5em}
+@keyframes up{to{transform:none}}@keyframes fi{to{opacity:1}}
+.hero p.l{font-size:18.5px;color:#CFC5B5;max-width:520px;opacity:0;animation:fi 1s 1s forwards}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px;opacity:0;animation:fi 1s 1.2s forwards}
+.hstats{display:flex;gap:46px;margin-top:48px;opacity:0;animation:fi 1s 1.5s forwards}
+.hstats b{display:block;font:500 50px/1 var(--serif);color:var(--cream)}
+.hstats small{font:700 10px var(--sans);letter-spacing:.24em;text-transform:uppercase;color:#9C9282}
+.pour{justify-self:center;width:min(420px,100%);position:relative}
+.pour svg{width:100%;display:block;overflow:visible}
+.bottle{transform-box:view-box;transform-origin:300px 150px;animation:tilt 7s ease-in-out infinite}
+@keyframes tilt{0%,8%{transform:rotate(0)}22%,58%{transform:rotate(-58deg)}72%,100%{transform:rotate(0)}}
+.stream{stroke-dasharray:200;stroke-dashoffset:200;animation:stream 7s ease-in-out infinite}
+@keyframes stream{0%,20%{stroke-dashoffset:200;opacity:1}26%,56%{stroke-dashoffset:0;opacity:1}62%{stroke-dashoffset:-200;opacity:1}63%,100%{opacity:0;stroke-dashoffset:200}}
+.wine{transform-box:fill-box;transform-origin:bottom;animation:fill 7s ease-in-out infinite}
+@keyframes fill{0%,22%{transform:scaleY(.08)}58%,90%{transform:scaleY(1)}100%{transform:scaleY(.08)}}
+.water{position:absolute;left:0;right:0;bottom:0;height:150px;z-index:1;overflow:hidden;background:linear-gradient(#0F1A17,#123A33)}
+.water i{position:absolute;height:2px;border-radius:2px;background:linear-gradient(90deg,transparent,#D6A84E88,transparent);animation:shim 6s ease-in-out infinite}
+@keyframes shim{0%,100%{transform:translateX(-30px);opacity:.25}50%{transform:translateX(30px);opacity:.9}}
+.water svg{position:absolute;bottom:0;left:0;width:100%;height:100%}
+
+section{padding:140px 0;position:relative}
+
+/* PANINO BUILDER */
+.pan .head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap}
+.pan .head p{max-width:430px;color:var(--muted)}
+.pb{display:grid;grid-template-columns:1fr 1fr;gap:60px;margin-top:60px;align-items:center}
+.grp{margin-bottom:26px}
+.grp h4{font:700 11px var(--sans);letter-spacing:.26em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{border:1px solid #1A151233;background:#fff;padding:10px 16px;border-radius:99px;font:600 14px var(--sans);cursor:pointer;color:var(--ink);transition:.25s}
+.chips button:hover{border-color:var(--wine)}
+.chips button.on{background:var(--wine);border-color:var(--wine);color:#fff}
+.stage{background:var(--cream);border-radius:28px;aspect-ratio:1;display:grid;place-items:center;position:relative;overflow:hidden}
+.stage::before{content:"";position:absolute;inset:14%;border-radius:50%;background:radial-gradient(#fff,#F4ECDD);box-shadow:0 30px 60px -30px #0004}
+.stage svg{position:relative;width:82%;overflow:visible}
+.ly{transition:transform .6s cubic-bezier(.3,1.5,.5,1),opacity .4s}
+.ly.off{opacity:0;transform:translateY(-60px)}
+.order{position:absolute;left:0;right:0;bottom:26px;text-align:center;font:600 32px/1.1 var(--hand);color:var(--wine);padding:0 30px}
+.pnote{font-size:13px;color:var(--muted);margin-top:8px}
+
+/* WINE */
+.vino{background:var(--green);color:var(--cream);overflow:hidden}
+.vino .k{color:var(--gold)}.vino h2.t i{color:var(--gold)}
+.vg{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.vino p.s{color:#C9C0B0;margin-top:22px;font-size:18px}
+.wt{display:flex;gap:10px;flex-wrap:wrap;margin-top:34px}
+.wt button{border:1px solid #F4ECDD44;background:none;color:var(--cream);padding:12px 20px;border-radius:99px;font:700 12px var(--sans);letter-spacing:.14em;text-transform:uppercase;cursor:pointer;transition:.3s}
+.wt button.on{background:var(--cream);color:var(--green)}
+.wdesc{margin-top:26px;min-height:96px;border-left:2px solid var(--gold);padding-left:20px}
+.wdesc b{display:block;font:500 34px/1.1 var(--serif);font-style:italic}
+.wdesc span{color:#C9C0B0;font-size:15px}
+.glass{justify-self:center;width:min(360px,100%)}
+.glass svg{width:100%;display:block}
+#wfill{transition:fill .8s}
+#wlev{transition:transform 1s cubic-bezier(.3,1.3,.5,1);transform-box:fill-box;transform-origin:bottom}
+.fq{margin-top:46px;font:500 italic 26px/1.35 var(--serif);color:#E8DFCF}
+.fq small{display:block;font:700 10.5px var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--gold);margin-top:10px;font-style:normal}
+
+/* CAMPO */
+.campo .cg{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}
+.campo p.s{color:var(--muted);margin-top:22px;font-size:18px}
+.walk{list-style:none;margin-top:30px;counter-reset:w}
+.walk li{display:flex;gap:18px;align-items:baseline;padding:14px 0;border-bottom:1px solid #1A15121a}
+.walk li b{font:500 32px/1 var(--serif);color:var(--wine);min-width:34px}
+.mapsvg{background:#fff;border-radius:28px;padding:20px;box-shadow:0 40px 80px -50px #0005}
+.mapsvg svg{width:100%;display:block}
+#route{stroke-dasharray:6 8}
+#routeDraw{stroke-dasharray:700;stroke-dashoffset:700;transition:stroke-dashoffset 3s ease}
+.campo.in #routeDraw{stroke-dashoffset:0}
+.mlab{font:700 11px var(--sans);letter-spacing:.12em;text-transform:uppercase;fill:var(--ink)}
+.mlab.w{fill:#3E7A8C}
+
+/* REVIEWS */
+.rev{background:var(--cream);text-align:center}
+.rates{display:flex;justify-content:center;gap:70px;flex-wrap:wrap;margin:46px 0 70px}
+.rates b{display:block;font:500 76px/1 var(--serif);color:var(--wine)}
+.rates small{font:700 10.5px var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
+.qbox{position:relative;max-width:920px;margin:0 auto;min-height:200px}
+.qq{position:absolute;inset:0;opacity:0;transform:translateY(16px);transition:opacity 1s,transform 1s;pointer-events:none}
+.qq.on{opacity:1;transform:none}
+.qq blockquote{font:500 italic clamp(30px,3.6vw,48px)/1.2 var(--serif)}
+.qq cite{display:block;margin-top:22px;font:700 11.5px var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--wine);font-style:normal}
+.qnav{display:flex;justify-content:center;gap:10px;margin-top:16px}
+.qnav button{width:30px;height:2px;border:0;background:#1A151230;cursor:pointer;transition:.4s}.qnav button.on{background:var(--wine);width:56px}
+
+/* VISIT */
+.vis{background:var(--night);color:var(--cream)}
+.vis .k{color:var(--gold)}.vis h2.t i{color:var(--gold)}
+.vsg{display:grid;grid-template-columns:1fr 1fr;gap:70px}
+.vis p.s{color:#C9C0B0;margin-top:20px}
+.hours{width:100%;border-collapse:collapse;margin-top:30px}
+.hours td{padding:13px 0;border-bottom:1px solid #F4ECDD1c}
+.hours td:last-child{text-align:right}
+.hours tr.t td{color:var(--gold)}
+.info{display:grid;gap:12px;margin-top:26px;color:#DDD3C3}
+.info a{border-bottom:1px solid #F4ECDD44}
+.map{border-radius:4px;overflow:hidden;filter:grayscale(.4) contrast(1.05);min-height:520px}
+.map iframe{width:100%;height:100%;min-height:520px;border:0;display:block}
+footer.site{background:#0A120F;color:#9C9282;padding:70px 0 50px;text-align:center}
+footer.site .logo{font-size:48px;color:var(--cream)}
+footer.site p{margin-top:14px;font-size:13.5px}
+.demo{max-width:860px;margin:34px auto 0;font-size:11.5px;color:#766D61}
+.mbar{display:none}
+.rv{opacity:0;transform:translateY(34px);transition:opacity 1s,transform 1s cubic-bezier(.2,.8,.1,1)}.rv.in{opacity:1;transform:none}
+
+@media(max-width:980px){
+ .links,nav .btn,.logo small{display:none}
+ section{padding:96px 0}.wrap{padding:0 22px}
+ .hg{grid-template-columns:1fr;min-height:0;padding-top:50px;padding-bottom:170px;gap:30px}
+ .pour{width:260px}
+ .hstats{gap:28px}.hstats b{font-size:38px}
+ .pb,.vg,.cg,.vsg{grid-template-columns:1fr;gap:46px}
+ .campo .cg{grid-template-columns:1fr;gap:40px}
+ .strip .wrap>span:last-child{display:none}
+ .map,.map iframe{min-height:340px}
+ .order{font-size:24px;bottom:16px}
+ footer.site{padding-bottom:110px}
+ .mbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--night)}
+ .mbar a{text-align:center;padding:17px 0 calc(17px + env(safe-area-inset-bottom));font:700 12px var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--cream)}
+ .mbar a:last-child{background:var(--gold);color:var(--night)}
+}
+</style>
+</head>
+<body>
+<div class="strip"><div class="wrap"><span><span class="dot" id="dot"></span><span id="stx"></span></span><span><span class="it">Campo San Stin · a due passi dai Frari</span><span class="en">Campo San Stin · two minutes from the Frari</span></span></div></div>
+
+<nav><div class="wrap">
+ <a class="logo" href="#top">La Bottiglia<small>Venezia · San Polo</small></a>
+ <div class="links">
+  <a href="#panino"><span class="it">Il panino</span><span class="en">Panini</span></a>
+  <a href="#vino"><span class="it">I vini</span><span class="en">Wine</span></a>
+  <a href="#campo">Campo San Stin</a>
+  <a href="#visita"><span class="it">Orari</span><span class="en">Hours</span></a>
+ </div>
+ <div class="nr">
+  <div class="lang"><button class="on" data-l="it">IT</button><button data-l="en">EN</button></div>
+  <a class="btn g" href="#visita"><span class="it">Come arrivare</span><span class="en">Directions</span></a>
+ </div>
+</div></nav>
+
+<header class="hero" id="top">
+ <div class="wrap hg">
+  <div>
+   <div class="eyebrow"><span class="it">un bàcaro in campo San Stin</span><span class="en">a little bàcaro in Campo San Stin</span></div>
+   <h1><span><b>La</b></span><span><b>Bottiglia</b></span></h1>
+   <p class="l"><span class="it">Vini naturali, panini fatti al momento con salumi e formaggi del territorio, e qualche tavolo sul rio. Il posto dove fermarsi tra i Frari e Rialto.</span><span class="en">Natural wines, panini made to order with local cured meats and cheeses, and a few tables by the canal. The place to stop between the Frari and Rialto.</span></p>
+   <div class="cta"><a class="btn g" href="#panino"><span class="it">Crea il tuo panino</span><span class="en">Build your panino</span></a><a class="btn o" href="#visita"><span class="it">Orari e mappa</span><span class="en">Hours & map</span></a></div>
+   <div class="hstats"><div><b class="cnt" data-to="4.7" data-d="1">4.7★</b><small>Google</small></div><div><b class="cnt" data-to="1758">1,758</b><small class="it">recensioni</small><small class="en">reviews</small></div><div><b class="cnt" data-to="2" data-pre="~" data-suf=" min">2 min</b><small class="it">dai Frari</small><small class="en">from the Frari</small></div></div>
+  </div>
+  <div class="pour" aria-hidden="true">
+   <svg viewBox="0 0 400 460">
+    <g class="bottle">
+     <path d="M262 30 h28 v58 q0 14 14 26 q20 18 20 46 v150 q0 14 -14 14 h-68 q-14 0 -14 -14 v-150 q0 -28 20 -46 q14 -12 14 -26z" fill="#1E4A3D" stroke="#2F6B5A" stroke-width="2"/>
+     <rect x="262" y="22" width="28" height="14" rx="2" fill="#7A1F2B"/>
+     <rect x="236" y="168" width="80" height="84" rx="4" fill="#F4ECDD"/>
+     <text x="276" y="206" text-anchor="middle" font-family="Cormorant Garamond,serif" font-style="italic" font-size="20" fill="#7A1F2B">La</text>
+     <text x="276" y="230" text-anchor="middle" font-family="Cormorant Garamond,serif" font-style="italic" font-size="17" fill="#1A1512">Bottiglia</text>
+     <path d="M300 120 q8 30 6 140" stroke="#ffffff22" stroke-width="5" fill="none" stroke-linecap="round"/>
+    </g>
+    <path class="stream" d="M178 132 q-14 60 -14 150" stroke="#9E2B3A" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <g transform="translate(160 290)">
+     <defs><clipPath id="bowl"><path d="M-62 0 q0 78 62 86 q62 -8 62 -86z"/></clipPath></defs>
+     <g clip-path="url(#bowl)"><rect class="wine" x="-70" y="20" width="140" height="70" fill="#7A1F2B"/></g>
+     <path d="M-62 0 q0 78 62 86 q62 -8 62 -86z" fill="#ffffff10" stroke="#F4ECDDaa" stroke-width="2.5"/>
+     <path d="M0 86 v66 M-40 156 h80" stroke="#F4ECDDaa" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+     <path d="M-48 14 q2 40 22 60" stroke="#ffffff44" stroke-width="3" fill="none" stroke-linecap="round"/>
+    </g>
+   </svg>
+  </div>
+ </div>
+ <div class="water" aria-hidden="true">
+  <svg viewBox="0 0 1440 150" preserveAspectRatio="none"><path d="M0 40 q60 -14 120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 v110 h-1440z" fill="#123A33"/></svg>
+  <i style="left:12%;top:58px;width:120px"></i><i style="left:38%;top:84px;width:180px;animation-delay:1s"></i><i style="left:66%;top:64px;width:140px;animation-delay:2s"></i><i style="left:84%;top:104px;width:90px;animation-delay:3s"></i><i style="left:24%;top:118px;width:150px;animation-delay:1.6s"></i><i style="left:52%;top:128px;width:110px;animation-delay:2.6s"></i>
+ </div>
+</header>
+
+<section id="panino" class="pan"><div class="wrap">
+ <div class="head rv"><div><div class="k"><span class="it">Fatto al momento</span><span class="en">Made to order</span></div>
+ <h2 class="t"><span class="it">Il tuo<br><i>panino.</i></span><span class="en">Your<br><i>panino.</i></span></h2></div>
+ <p><span class="it">Scegli dal menù o crealo tu: salumi e formaggi locali, tagliati e farciti davanti a te. C'è anche la versione vegana.</span><span class="en">Pick from the menu or build your own: local cured meats and cheeses, sliced and filled in front of you. There's a vegan option too.</span></p></div>
+ <div class="pb">
+  <div class="rv" id="pick"></div>
+  <div class="stage rv">
+   <svg viewBox="0 0 300 220" aria-hidden="true">
+    <ellipse cx="150" cy="200" rx="120" ry="12" fill="#0002"/>
+    <g id="pBread0"><path d="M40 170 q0 22 22 24 h176 q22 -2 22 -24 v-6 h-220z" fill="#D9A45B"/></g>
+    <g class="ly" id="lMeat"><path id="meatP" d="M34 160 q20 -12 40 -2 q20 -12 40 0 q20 -12 40 0 q20 -12 40 0 q20 -12 40 0 q20 -10 32 2 v10 h-232z" fill="#D9707A"/></g>
+    <g class="ly" id="lCheese"><path id="cheeseP" d="M38 146 h224 v10 l-14 10 l-14 -10 l-14 12 l-14 -12 l-14 10 l-14 -10 l-14 12 l-14 -12 l-14 10 l-14 -10 l-14 12 l-14 -12 l-14 10 l-14 -10 l-14 12 l-14 -12z" fill="#F3E9CF"/></g>
+    <g class="ly" id="lExtra"><g id="extraP"></g></g>
+    <g class="ly" id="lTop"><path d="M36 136 q0 -60 114 -64 q114 4 114 64 q0 8 -10 8 h-208 q-10 0 -10 -8z" fill="#E2B36A"/><path d="M70 110 q10 -16 26 -18 M140 92 q12 -6 26 -2 M206 104 q10 6 16 16" stroke="#F6D79C" stroke-width="5" stroke-linecap="round" fill="none"/></g>
+   </svg>
+   <div class="order" id="order"></div>
+  </div>
+ </div>
+ <p class="pnote"><span class="it">Esempi dalle recensioni dei clienti. Il menù del giorno è al banco.</span><span class="en">Examples from guest reviews. Today's selection is at the counter.</span></p>
+</div></section>
+
+<section id="vino" class="vino"><div class="wrap vg">
+ <div class="rv">
+  <div class="k"><span class="it">In bottiglia, naturalmente</span><span class="en">Naturally, in the bottle</span></div>
+  <h2 class="t"><span class="it">Un calice,<br><i>naturale.</i></span><span class="en">A glass,<br><i>naturally.</i></span></h2>
+  <p class="s"><span class="it">Vini naturali e biologici, scelti con cura e raccontati al banco da chi li conosce bene. Chiedi un consiglio: è la parte migliore.</span><span class="en">Natural and organic wines, carefully chosen and explained at the counter by people who know them well. Ask for a recommendation – it's the best part.</span></p>
+  <div class="wt" id="wt"></div>
+  <div class="wdesc" id="wdesc"></div>
+  <p class="fq">“Well-curated wine list (exceptional Amarone) … excellent panini.”<small>Frommer's</small></p>
+ </div>
+ <div class="glass rv" aria-hidden="true">
+  <svg viewBox="0 0 300 420">
+   <defs><clipPath id="gb"><path d="M60 40 q-10 150 90 170 q100 -20 90 -170z"/></clipPath></defs>
+   <g clip-path="url(#gb)"><rect id="wlev" x="40" y="90" width="220" height="140"><animate attributeName="y" values="90;86;90" dur="4s" repeatCount="indefinite"/></rect></g>
+   <rect id="wfill" x="0" y="0" width="0" height="0"/>
+   <path d="M60 40 q-10 150 90 170 q100 -20 90 -170z" fill="#ffffff0c" stroke="#F4ECDDcc" stroke-width="3"/>
+   <path d="M150 210 v140 M90 360 h120" stroke="#F4ECDDcc" stroke-width="3" stroke-linecap="round"/>
+   <path d="M80 60 q-4 80 30 120" stroke="#ffffff40" stroke-width="5" fill="none" stroke-linecap="round"/>
+  </svg>
+ </div>
+</div></section>
+
+<section id="campo" class="campo"><div class="wrap cg">
+ <div class="rv">
+  <div class="k"><span class="it">Dove siamo</span><span class="en">Where we are</span></div>
+  <h2 class="t"><span class="it">Campo<br><i>San Stin.</i></span><span class="en">Campo<br><i>San Stin.</i></span></h2>
+  <p class="s"><span class="it">Un campo tranquillo di San Polo, sul rio, dietro la Basilica dei Frari. Cinque sgabelli dentro, qualche tavolo fuori – e tanti in piedi con un calice in mano.</span><span class="en">A quiet square in San Polo, by the canal, just behind the Frari basilica. Five stools inside, a few tables outside – and plenty of people standing with a glass in hand.</span></p>
+  <ul class="walk">
+   <li><b>1</b><span><span class="it">Scendi dal vaporetto a <strong>San Tomà</strong>.</span><span class="en">Get off the vaporetto at <strong>San Tomà</strong>.</span></span></li>
+   <li><b>2</b><span><span class="it">Passa per Campo San Tomà fino ai <strong>Frari</strong>.</span><span class="en">Walk through Campo San Tomà to the <strong>Frari</strong>.</span></span></li>
+   <li><b>3</b><span><span class="it">Dietro la basilica: <strong>Campo San Stin</strong>. Ci siamo.</span><span class="en">Behind the basilica: <strong>Campo San Stin</strong>. You're here.</span></span></li>
+  </ul>
+ </div>
+ <div class="mapsvg rv">
+  <svg viewBox="0 0 520 420" aria-hidden="true">
+   <rect width="520" height="420" rx="16" fill="#F3EEE4"/>
+   <path d="M-10 330 C120 300 200 360 300 340 S470 300 540 320 L540 430 L-10 430Z" fill="#BFD6DC"/>
+   <text class="mlab w" x="40" y="392">Canal Grande</text>
+   <path d="M150 -10 C170 90 140 160 180 230 S250 300 240 340" stroke="#BFD6DC" stroke-width="12" fill="none"/>
+   <path d="M330 -10 C320 60 360 110 350 170" stroke="#BFD6DC" stroke-width="10" fill="none"/>
+   <text class="mlab w" x="356" y="60" transform="rotate(80 356 60)">Rio San Stin</text>
+   <g fill="#E3DACB"><rect x="40" y="40" width="90" height="70" rx="6"/><rect x="40" y="130" width="80" height="90" rx="6"/><rect x="200" y="40" width="110" height="60" rx="6"/><rect x="380" y="40" width="100" height="80" rx="6"/><rect x="380" y="150" width="100" height="100" rx="6"/><rect x="60" y="240" width="90" height="50" rx="6"/></g>
+   <rect x="200" y="120" width="120" height="90" rx="8" fill="#D8C7AE"/>
+   <text class="mlab" x="260" y="170" text-anchor="middle">Frari</text>
+   <path id="routeDraw" d="M270 318 C262 290 250 260 240 230 C250 214 300 220 330 200 C345 170 340 140 300 112" stroke="#7A1F2B" stroke-width="4" fill="none" stroke-linecap="round"/>
+   <circle cx="270" cy="322" r="9" fill="#3E7A8C"/><text class="mlab" x="284" y="326">San Tomà ⛴</text>
+   <circle cx="300" cy="108" r="14" fill="#7A1F2B"/><circle cx="300" cy="108" r="22" fill="none" stroke="#7A1F2B" stroke-width="2" opacity=".4"><animate attributeName="r" values="14;30;14" dur="2.4s" repeatCount="indefinite"/><animate attributeName="opacity" values=".6;0;.6" dur="2.4s" repeatCount="indefinite"/></circle>
+   <text x="300" y="80" text-anchor="middle" font-family="Caveat,cursive" font-size="26" fill="#7A1F2B">La Bottiglia</text>
+  </svg>
+ </div>
+</div></section>
+
+<section class="rev"><div class="wrap">
+ <div class="rv"><div class="k"><span class="it">Dicono di noi</span><span class="en">What guests say</span></div>
+ <h2 class="t"><span class="it">Il miglior panino<br><i>di Venezia?</i></span><span class="en">The best panino<br><i>in Venice?</i></span></h2></div>
+ <div class="rates rv"><div><b>4.7★</b><small>Google · 1,758</small></div><div><b>4.7★</b><small>Tripadvisor · 1,200+</small></div></div>
+ <div class="qbox" id="qbox"></div>
+ <div class="qnav" id="qnav"></div>
+</div></section>
+
+<section id="visita" class="vis"><div class="wrap vsg">
+ <div class="rv">
+  <div class="k"><span class="it">Vieni a trovarci</span><span class="en">Visit us</span></div>
+  <h2 class="t"><span class="it">Aperti<br><i>tutti i giorni.</i></span><span class="en">Open<br><i>every day.</i></span></h2>
+  <p class="s"><span class="it">Non si prenota: passa per un panino a pranzo o un calice al tramonto.</span><span class="en">No bookings – drop by for a panino at lunch or a glass at sunset.</span></p>
+  <table class="hours" id="hours"></table>
+  <div class="info">
+   <div>📍 Campo San Stin 2537, San Polo, 30125 Venezia</div>
+   <div>☎ <a href="tel:+390414762426">+39 041 476 2426</a></div>
+   <div>⛴ <span class="it">Vaporetto: San Tomà</span><span class="en">Vaporetto: San Tomà</span></div>
+   <div>👍 <a href="https://www.facebook.com/labottigliavenice/" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.instagram.com/labottiglia_venice/" target="_blank" rel="noopener">Instagram</a></div>
+  </div>
+ </div>
+ <div class="map rv"><iframe loading="lazy" title="Mappa" src="https://www.google.com/maps?q=La+Bottiglia,+Campo+San+Stin+2537,+San+Polo,+Venezia&z=17&output=embed"></iframe></div>
+</div></section>
+
+<footer class="site"><div class="wrap">
+ <div class="logo">La Bottiglia</div>
+ <p>Campo San Stin 2537 · San Polo · Venezia · <a href="tel:+390414762426">+39 041 476 2426</a></p>
+ <div class="demo"><span class="it">Concept di sito web preparato per La Bottiglia da Mohid Arbaz – anteprima dimostrativa, non è il sito ufficiale. Illustrazioni originali (sostituibili con le vostre foto). Recensioni e citazioni da fonti pubbliche (Google, Tripadvisor, Frommer's). Menù, orari e contatti da confermare con il locale.</span><span class="en">Website concept prepared for La Bottiglia by Mohid Arbaz – demo preview, not the official website. Original illustrations (can be replaced with your own photos). Reviews and quotes from public sources (Google, Tripadvisor, Frommer's). Menu, hours and contact details to be confirmed with the bar.</span></div>
+</div></footer>
+
+<div class="mbar"><a href="#panino">Panini</a><a href="tel:+390414762426"><span class="it">Chiama</span><span class="en">Call</span></a></div>
+
+<script>
+let L="it",qi=0;
+const P={
+ meat:[["Mortadella","Mortadella","#E7A0A6"],["Prosciutto crudo","Prosciutto","#D9707A"],["Coppa","Coppa","#A8424E"],["Pastrami del giorno","Pastrami of the day","#8E3A36"],["Roast beef","Roast beef","#7E4436"],["Seitan (vegano)","Seitan (vegan)","#B48A5A"]],
+ cheese:[["Mozzarella di bufala","Buffalo mozzarella","#FBF8F0"],["Gorgonzola","Gorgonzola","#EFE6C8"],["Burrata","Burrata","#FFFDF6"],["Senza formaggio","No cheese",""]],
+ extra:[["Rucola","Rocket","rucola"],["Pomodori","Tomatoes","pom"],["Verdure grigliate","Grilled veg","veg"],["Niente","Nothing",""]]};
+const sel={meat:0,cheese:0,extra:0};
+const W=[
+ {it:"Rosso",en:"Red",c:"#6E1A26",h:1,dIt:"Dal Veneto e oltre: anche un Amarone che Frommer's chiama «eccezionale».",dEn:"From the Veneto and beyond – including an Amarone Frommer's calls “exceptional”."},
+ {it:"Bianco",en:"White",c:"#E9D9A0",h:.85,dIt:"Freschi e minerali, perfetti con i salumi.",dEn:"Fresh and mineral, perfect with cured meats."},
+ {it:"Orange",en:"Orange",c:"#D98A3A",h:.9,dIt:"Macerati, naturali, sorprendenti. Chiedi al banco.",dEn:"Skin-contact, natural, surprising. Ask at the counter."},
+ {it:"Spritz",en:"Spritz",c:"#F0642E",h:1.05,dIt:"Il rito veneziano delle sei, in campo.",dEn:"The Venetian six o'clock ritual, out on the square."}];
+let wi=0;
+const Q=[
+ ["Probably some of the best panini I will eat in my life, so delectable!","Google · Dec 2025"],
+ ["The Pastrami Special of the day was really good, but the Coppa was outstanding!","Torrie S. · Google · May 2026"],
+ ["The bar staff were very knowledgeable about wines.","Ayse Y. · Google · Mar 2026"],
+ ["Best panini I had in Venice. It was made to order and the meat, the cheese, the veg are fresh.","Peter P. · Google"],
+ ["Great freshly made panini. You can choose from the menu or create your own panini.","Marija L. · Google"],
+ ["Great food and drinks! The staff was very polite and helpful.","Chara G. · Google · Jan 2026"]];
+const DAYS={it:["Domenica","Lunedì","Martedì","Mercoledì","Giovedì","Venerdì","Sabato"],en:["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"]};
+const OP=660,CL=d=>d===5||d===6?1410:1350,fmt=m=>`${String(Math.floor(m/60)).padStart(2,"0")}:${String(m%60).padStart(2,"0")}`;
+function now(){const p=new Intl.DateTimeFormat("en-US",{timeZone:"Europe/Rome",weekday:"short",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).formatToParts(new Date());const g=t=>p.find(x=>x.type===t).value;return{d:["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].indexOf(g("weekday")),m:+g("hour")*60+ +g("minute")}}
+function status(){const n=now(),op=n.m>=OP&&n.m<CL(n.d);let t;
+ if(op)t=L==="it"?`Aperto ora · fino alle ${fmt(CL(n.d))}`:`Open now · until ${fmt(CL(n.d))}`;
+ else if(n.m<OP)t=L==="it"?"Chiuso · apre oggi alle 11:00":"Closed · opens today at 11:00";
+ else t=L==="it"?"Chiuso · apre domani alle 11:00":"Closed · opens tomorrow at 11:00";
+ document.getElementById("dot").className="dot "+(op?"op":"cl");document.getElementById("stx").textContent=t;return n}
+function hours(n){document.getElementById("hours").innerHTML=[1,2,3,4,5,6,0].map(d=>`<tr class="${d===n.d?"t":""}"><td>${DAYS[L][d]}</td><td>11:00 – ${fmt(CL(d))}</td></tr>`).join("")}
+function extraSVG(k){if(k==="rucola"){let s="";for(let i=0;i<9;i++)s+=`<path d="M${50+i*24} 146 q10 -14 20 0 q-10 6 -20 0z" fill="#4E8A3A"/>`;return s}
+ if(k==="pom"){let s="";for(let i=0;i<5;i++)s+=`<ellipse cx="${66+i*42}" cy="144" rx="18" ry="6" fill="#D2402E"/>`;return s}
+ if(k==="veg"){let s="";for(let i=0;i<5;i++)s+=`<rect x="${52+i*42}" y="139" width="34" height="9" rx="4" fill="${i%2?"#6A2E5C":"#C9A13A"}"/><path d="M${56+i*42} 143 h26" stroke="#3B2A1A" stroke-width="1.5"/>`;return s}return""}
+function pick(){const lab={meat:["Salume","Meat"],cheese:["Formaggio","Cheese"],extra:["In più","Extra"]};
+ document.getElementById("pick").innerHTML=Object.keys(P).map(g=>`<div class="grp"><h4>${lab[g][L==="it"?0:1]}</h4><div class="chips">${P[g].map((o,i)=>`<button class="${sel[g]===i?"on":""}" data-g="${g}" data-i="${i}">${L==="it"?o[0]:o[1]}</button>`).join("")}</div></div>`).join("");
+ document.querySelectorAll("#pick button").forEach(b=>b.onclick=()=>{sel[b.dataset.g]=+b.dataset.i;build(b.dataset.g)});paint()}
+function paint(){const m=P.meat[sel.meat],c=P.cheese[sel.cheese],e=P.extra[sel.extra];
+ document.getElementById("meatP").setAttribute("fill",m[2]);
+ document.getElementById("lCheese").classList.toggle("off",!c[2]);if(c[2])document.getElementById("cheeseP").setAttribute("fill",c[2]);
+ document.getElementById("extraP").innerHTML=extraSVG(e[2]);document.getElementById("lExtra").classList.toggle("off",!e[2]);
+ const parts=[L==="it"?m[0]:m[1]];if(c[2])parts.push(L==="it"?c[0]:c[1]);if(e[2])parts.push(L==="it"?e[0]:e[1]);
+ document.getElementById("order").textContent=parts.join(" + ").toLowerCase().replace(/^./,x=>x.toUpperCase())}
+function build(g){const order=["lTop","lExtra","lCheese","lMeat"];const stop={meat:"lMeat",cheese:"lCheese",extra:"lExtra"}[g];
+ const up=order.slice(0,order.indexOf(stop)+1);up.forEach(id=>document.getElementById(id).classList.add("off"));
+ setTimeout(()=>{pick();up.slice().reverse().forEach((id,k)=>setTimeout(()=>{const el=document.getElementById(id);if(id==="lCheese"&&!P.cheese[sel.cheese][2])return;if(id==="lExtra"&&!P.extra[sel.extra][2])return;el.classList.remove("off")},k*180))},380)}
+function wines(){document.getElementById("wt").innerHTML=W.map((w,i)=>`<button class="${i===wi?"on":""}" data-i="${i}">${w[L]}</button>`).join("");
+ document.querySelectorAll("#wt button").forEach(b=>b.onclick=()=>{wi=+b.dataset.i;wines()});
+ const w=W[wi],r=document.getElementById("wlev");r.setAttribute("fill",w.c);r.style.transform=`scaleY(${w.h})`;
+ document.getElementById("wdesc").innerHTML=`<b>${w[L]}</b><span>${L==="it"?w.dIt:w.dEn}</span>`}
+function quotes(){document.getElementById("qbox").innerHTML=Q.map((q,i)=>`<div class="qq ${i===qi?"on":""}"><blockquote>“${q[0]}”</blockquote><cite>${q[1]}</cite></div>`).join("");
+ document.getElementById("qnav").innerHTML=Q.map((q,i)=>`<button class="${i===qi?"on":""}" data-i="${i}" aria-label="${i+1}"></button>`).join("");
+ document.querySelectorAll("#qnav button").forEach(b=>b.onclick=()=>{qi=+b.dataset.i;showQ()})}
+function showQ(){document.querySelectorAll(".qq").forEach((e,i)=>e.classList.toggle("on",i===qi));document.querySelectorAll("#qnav button").forEach((e,i)=>e.classList.toggle("on",i===qi))}
+setInterval(()=>{qi=(qi+1)%Q.length;showQ()},6500);
+function render(){document.documentElement.lang=L;document.body.classList.toggle("en",L==="en");const n=status();hours(n);pick();wines()}
+document.querySelectorAll(".lang button").forEach(b=>b.onclick=()=>{L=b.dataset.l;document.querySelectorAll(".lang button").forEach(x=>x.classList.toggle("on",x===b));render()});
+if(/lang=en/.test(location.search)){L="en";document.querySelectorAll(".lang button").forEach(x=>x.classList.toggle("on",x.dataset.l==="en"))}
+render();quotes();setInterval(()=>{if(!document.hidden)status()},60000);
+function countUp(el){const to=+el.dataset.to,dec=+(el.dataset.d||0),pre=el.dataset.pre||"",suf=el.dataset.suf||"",t0=performance.now();const f=t=>{const k=Math.min(1,(t-t0)/1800),e=1-Math.pow(1-k,3),v=to*e;el.textContent=dec?v.toFixed(dec)+"★":pre+Math.round(v).toLocaleString("en-US")+suf;if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
+setTimeout(()=>document.querySelectorAll(".cnt").forEach(countUp),1500);
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.2});
+document.querySelectorAll(".rv,.campo").forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
